@@ -1,3 +1,4 @@
+import { DonateLink } from "@/components/common/donate-link";
 import { LiveClock } from "@/components/common/live-clock";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { StudioSelector } from "@/components/layout/studio-selector";
@@ -19,7 +20,8 @@ export function Topbar({ title, description }: TopbarProps) {
           ) : null}
         </div>
       </div>
-      <div className="flex shrink-0 items-center gap-3">
+      <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+        <DonateLink compact className="h-8 px-2.5 py-0" />
         <StudioSelector />
         <div className="hidden sm:block">
           <LiveClock />

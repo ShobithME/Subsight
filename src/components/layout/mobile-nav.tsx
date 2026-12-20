@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
+import { DonateLink } from "@/components/common/donate-link";
 import { NAV_ITEMS } from "@/constants/navigation";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -47,6 +48,7 @@ export function MobileNav() {
                 </Link>
               );
             })}
+            <DonateLink className="mt-1 w-full" onClick={() => setOpen(false)} />
           </nav>
         </div>
       ) : null}

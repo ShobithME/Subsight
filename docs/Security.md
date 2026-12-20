@@ -15,6 +15,9 @@ the browser.
   clears the document.
 - There is no backend, database, analytics beacon, or upload endpoint
   for customer media.
+- Donations are optional. The Support SubSight control is a normal
+  link to a hosted Razorpay page. SubSight does not embed checkout,
+  collect card or bank details, or load Razorpay scripts.
 - Report downloads are created as browser `Blob` URLs.
 
 ## Input handling

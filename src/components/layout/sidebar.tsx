@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { DonateLink } from "@/components/common/donate-link";
 import { NAV_ITEMS } from "@/constants/navigation";
 import { cn } from "@/lib/utils";
 
@@ -43,6 +44,10 @@ export function Sidebar() {
           );
         })}
       </nav>
+
+      <div className="border-t border-base-border p-3">
+        <DonateLink className="w-full" />
+      </div>
     </aside>
   );
 }
