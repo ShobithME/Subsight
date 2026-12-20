@@ -21,7 +21,7 @@ src/
                                 Select)
     layout/                     Structural chrome (Sidebar, Topbar, AppShell)
     common/                     Small reusable pieces with no feature ownership
-                                (EmptyState, LiveClock)
+                                (EmptyState, LiveClock, DonateLink, PortfolioLink)
     subtitle/                   Presentational components specific to subtitle
                                 data (SeverityBadge, CueRow, CueInspector —
                                 shared by Explorer and Safe Space)
@@ -89,6 +89,8 @@ src/
     qc-rules.ts                 Per-profile duration, line-length, reading-speed, and safe-area thresholds
     aspect-ratios.ts             ASPECT_RATIOS
     navigation.ts                NAV_ITEMS
+    donation.ts                  DONATION_URL
+    portfolio.ts                 PORTFOLIO_URL
 
   utils/
     timecode.ts                 Clock-time / offset-time ↔ milliseconds

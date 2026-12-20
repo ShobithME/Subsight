@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { DonateLink } from "@/components/common/donate-link";
+import { PortfolioLink } from "@/components/common/portfolio-link";
 import { NAV_ITEMS } from "@/constants/navigation";
 import { cn } from "@/lib/utils";
 
@@ -45,7 +46,8 @@ export function Sidebar() {
         })}
       </nav>
 
-      <div className="border-t border-base-border p-3">
+      <div className="flex flex-col gap-2 border-t border-base-border p-3">
+        <PortfolioLink className="w-full" />
         <DonateLink className="w-full" />
       </div>
     </aside>

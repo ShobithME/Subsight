@@ -18,6 +18,8 @@ the browser.
 - Donations are optional. The Support SubSight control is a normal
   link to a hosted Razorpay page. SubSight does not embed checkout,
   collect card or bank details, or load Razorpay scripts.
+- The Portfolio control is a normal link to Shobith's public portfolio.
+  SubSight does not embed or load scripts from that site.
 - Report downloads are created as browser `Blob` URLs.
 
 ## Input handling

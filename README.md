@@ -29,8 +29,9 @@ Open [http://localhost:3000](http://localhost:3000). The landing page is
 public; the console lives under `/overview`, `/validation`, `/safe-space`,
 `/explorer`, `/reports`, and `/settings`. Studio SOPs and the BBC TTML
 Validator are opened from the compact studio dropdown in the top-right
-of the console. **Support SubSight** opens a hosted Razorpay donation
-page in a new tab; the app does not collect payment details.
+of the console. **Portfolio** opens Shobith's portfolio in a new tab.
+**Support SubSight** opens a hosted Razorpay donation page in a new tab;
+the app does not collect payment details.
 
 **Two ways to load a document:** upload a `.ttml`/`.xml` file from the
 Validation or Explorer page (click or drag-and-drop), or click

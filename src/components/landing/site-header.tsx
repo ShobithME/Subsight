@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DonateLink } from "@/components/common/donate-link";
+import { PortfolioLink } from "@/components/common/portfolio-link";
 
 export function SiteHeader() {
   return (
@@ -12,6 +13,7 @@ export function SiteHeader() {
       </div>
 
       <div className="flex flex-wrap items-center justify-end gap-2">
+        <PortfolioLink />
         <DonateLink compact />
         <Link
           href="/overview"

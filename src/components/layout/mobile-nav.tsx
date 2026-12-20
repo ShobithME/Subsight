@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { DonateLink } from "@/components/common/donate-link";
+import { PortfolioLink } from "@/components/common/portfolio-link";
 import { NAV_ITEMS } from "@/constants/navigation";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -27,7 +28,7 @@ export function MobileNav() {
       </Button>
 
       {open ? (
-        <div className="absolute left-0 right-0 top-14 z-40 border-b border-base-border bg-base-surface p-3 shadow-lg">
+        <div className="absolute left-0 right-0 top-full z-40 border-b border-base-border bg-base-surface p-3 shadow-lg">
           <nav className="flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
               const isActive =
@@ -48,7 +49,8 @@ export function MobileNav() {
                 </Link>
               );
             })}
-            <DonateLink className="mt-1 w-full" onClick={() => setOpen(false)} />
+            <PortfolioLink className="mt-1 w-full" onClick={() => setOpen(false)} />
+            <DonateLink className="w-full" onClick={() => setOpen(false)} />
           </nav>
         </div>
       ) : null}
